@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block contenido %}
+
+<div class="container mt-5">
+    <div class="alert alert-danger">
+        <h1>Acceso Denegado</h1>
+        <p>No tienes permisos para acceder a esta página</p>
+        <a href="{% url 'notebook_list' %}" class="btn btn-primary">Volver al Inicio</a>
+    </div>
+</div>
+
+{% endblock %}

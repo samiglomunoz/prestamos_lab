@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+span.material-symbols-outlined{
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.alinear{
+    display: flex; 
+    justify-content: space-between;
+    padding: 0 1.3em;
+}
